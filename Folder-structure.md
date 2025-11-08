@@ -46,7 +46,8 @@
         - 2D PCB as SVG to be used in documentation and website
             - https://github.com/yaqwsx/PcbDraw
         - Schematics as SVG for documentation
-    - mech/ - STEP (in zip), and other mechanics related files
+    - mech/ - mechanics related files
+        - STEP (not compressed, since it's text based, git should be able to handle it well)
         - Blender export if setup
         - Top and bottom silk as images?
         - Test points DXF, countour DXF here (with dimensions and holes diameters)
